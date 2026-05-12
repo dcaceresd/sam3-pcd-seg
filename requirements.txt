@@ -1,0 +1,11 @@
+pyzmq>=25.0
+msgpack>=1.0
+msgpack-numpy>=0.4
+numpy>=1.24
+torch>=2.0
+transformers>=4.40
+opencv-python>=4.8
+open3d>=0.17
+Pillow>=10.0
+pyorbbecsdk2>=2.0
+pyrealsense2>=2.50; python_version<"3.13"
